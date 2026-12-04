@@ -1,6 +1,8 @@
+"""Sell a comb to a bald man, in one line: shine as a runway."""
+
 import os
 
-LINE = "For just $2, this comb turns your shine into a runway — zero tangles, zero bad hair days, guaranteed."
+LINE = "For only $2, this comb turns your shine into a runway — zero tangles, zero bad hair days, guaranteed."
 
 
 def main():
